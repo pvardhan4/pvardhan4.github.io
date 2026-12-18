@@ -138,7 +138,6 @@ header h1{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-
 .pub .links a{margin-right:14px;font-weight:600}
 .talks{margin-top:36px}
 .talks li{margin-bottom:8px}
-.plink{font-weight:600;color:var(--acc)}
 </style>
 <dialog id="story" aria-labelledby="stitle"><button class="sclose" aria-label="Close">×</button><div class="sbody"></div></dialog>
 
@@ -148,9 +147,9 @@ header h1{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-
 <div class="talks">
 <h3>Selected talks and posters</h3>
 <ul>
-<li><b>Examining structural consequences of pathogenic ANKLE2 variants using Gaussian accelerated molecular dynamics</b> — AIChE 2026, CHMS Research Symposium 2025 · <a class="plink" href="poster-ankle2.pdf" target="_blank" rel="noopener">Poster</a></li>
+<li><b>Examining structural consequences of pathogenic ANKLE2 variants using Gaussian accelerated molecular dynamics</b> — AIChE 2026, CHMS Research Symposium 2025</li>
 <li><b>Integrating experimentation and computation to dissect a Zika virus-host protein interaction</b> — CZ Biohub 2025, Biophysical Society 2025, DEB Annual Research Symposium 2025, CHMS Research Symposium 2024, Bay Virology Symposium 2024</li>
-<li><b>Image-based profiling of small molecules in an autophagy-dependent manner</b> — CHMS Research Symposium 2023 · <a class="plink" href="poster-autophagy.pdf" target="_blank" rel="noopener">Poster</a></li>
+<li><b>Image-based profiling of small molecules in an autophagy-dependent manner</b> — CHMS Research Symposium 2023</li>
 </ul>
 </div>
 </div></section>
@@ -255,7 +254,7 @@ const pubs=[
 {y:2025,t:"Yellow Fever Virus interactomes reveal common and divergent strategies of replication and evolution for mosquito-borne flaviviruses",a:"Kenaston M. W., Cherkashchenko L.<sup>†</sup>, Skawinski C. L. S.<sup>†</sup>, Fishburn A. T., <b>Peddamallu V.</b>, Florio C. J., Robertson A. E., Bhattacharya T., Young J. M., Malik H. S. & Shah P. S.",v:"bioRxiv (2025) · accepted at Cell · <sup>†</sup>equal contribution",u:"https://doi.org/10.1101/2025.06.14.659623"},
 {y:2024,t:"Let's talk about flux: the rising potential of autophagy rate measurements in disease",a:"Beesabathuni N. S., Kenaston M. W., Gangaraju R., Adia N. A. B., <b>Peddamallu V.</b> & Shah P. S.",v:"Autophagy 20(11), 2574-2580 (2024)",u:"https://pubmed.ncbi.nlm.nih.gov/38984617/"}
 ];
-document.getElementById('publist').innerHTML=pubs.map(p=>`<div class="pub"><div class="yr">${p.y}</div><div><h3>${p.t}</h3><p>${p.a}</p><p>${p.v}</p><p class="links"><a href="${p.u}">Paper</a><a href="#">PDF</a></p></div></div>`).join('');
+document.getElementById('publist').innerHTML=pubs.map(p=>`<div class="pub"><div class="yr">${p.y}</div><div><h3>${p.t}</h3><p>${p.a}</p><p>${p.v}</p><p class="links"><a href="${p.u}" target="_blank" rel="noopener">Read the paper</a></p></div></div>`).join('');
 
 const comp=["GROMACS","AMBER / AmberTools","GaMD","Weighted ensemble","MDAnalysis","Python","MATLAB","Linux / HPC / Slurm","AlphaFold / Multimer","ClusPro","CHARMM-GUI","ChimeraX","PyMOL","VMD","Cellpose","ImageJ","NIS-Elements","SnapGene","Affinity Designer","Git / Jupyter","LaTeX","Benchling"];
 const exp=["Mammalian cell culture","Affinity purification","Live-cell & fluorescence microscopy","Autophagy flux assays","Molecular cloning","PCR","Transfection","Stable cell lines","SDS-PAGE","Western blot","Immunofluorescence","Viability & proliferation assays"];
