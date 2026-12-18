@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vardhan Peddamallu</title>
+<meta name="claude:search" content="A personal academic website for a chemical engineering Ph.D. candidate, used for job and internship applications. It shows a short bio, research projects in molecular dynamics and virus-host protein interactions, publications, skills, teaching and contact links. Styled as a classic charcoal-and-white scientist portfolio in an elegant serif, with a portrait photo, flip cards for research projects and a small spinning alpha-helix mascot that hops onto buttons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<meta name="description" content="Vardhan Peddamallu — Ph.D. candidate in Chemical Engineering at UC Davis working on molecular dynamics simulations and virus-host protein interactions.">
+<style>
+:root{color-scheme:light;--hxb:#e2e5ea;--hxf:#d0d4db;--bg:#ffffff;--ink:#1a1c20;--mute:#55585f;--acc:#1a1c20;--accd:#40444c;--h1:#8b909a;--h2:#b3b7bf;--h3:#cfd2d8;--line:#e4e5e8;--soft:#f4f4f5}
+:root[data-theme=dark]{color-scheme:dark;--hxb:#262a31;--hxf:#3b404a;--bg:#121316;--ink:#ececee;--mute:#a9abb1;--acc:#e9ecf2;--accd:#ffffff;--h1:#e9ecf2;--h2:#8a909c;--h3:#5b6170;--line:#2a2c31;--soft:#1a1b1f}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--hxb:#262a31;--hxf:#3b404a;--bg:#121316;--ink:#ececee;--mute:#a9abb1;--acc:#e9ecf2;--accd:#ffffff;--h1:#e9ecf2;--h2:#8a909c;--h3:#5b6170;--line:#2a2c31;--soft:#1a1b1f}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 20px/1.55 'Cormorant Garamond',Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.1;margin:0}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(34px,4.6vw,48px);line-height:1;margin-bottom:28px}
+h3{font-size:23px;font-weight:700}
+a{color:var(--acc)}a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.hx{position:relative;display:inline-block;isolation:isolate}
+.hx svg{position:absolute;left:0;top:50%;transform:translateY(-50%);overflow:visible;pointer-events:none;color:var(--ink)}
+.hx .bk{z-index:-1;color:var(--hxb)}.hx .fr{z-index:1;color:var(--hxf);mix-blend-mode:multiply}
+:root[data-theme=dark] .hx .fr{mix-blend-mode:screen}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hx .fr{mix-blend-mode:screen}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>try{const t=localStorage.getItem("vp-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;min-height:60px;padding-block:6px}
+nav b,nav a{flex:none}
+nav b{color:var(--acc);margin-right:0!important;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:700;font-size:22px;white-space:nowrap;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;white-space:nowrap;opacity:.85;padding:10px 0}
+nav a:hover{opacity:1;color:var(--acc)}
+.tg{flex:none;position:relative;width:70px;height:36px;border-radius:999px;border:1px solid var(--line);background:var(--soft);display:flex;align-items:center;justify-content:space-between;padding:0 9px;cursor:pointer;color:var(--mute)}
+.tg::before{content:"";position:absolute;top:3px;left:3px;width:28px;height:28px;border-radius:50%;background:var(--ink);transition:transform .3s ease}
+.tg svg{position:relative;width:16px;height:16px;transition:color .3s}
+.tg .sun{color:var(--bg)}
+.tg[aria-checked=true]::before{transform:translateX(34px)}
+.tg[aria-checked=true] .sun{color:var(--mute)}.tg[aria-checked=true] .moon{color:var(--bg)}
+</style>
+<nav><div class="wrap"><b>Venkata Gnana Vardhan Reddy Peddamallu</b><span style="flex:1"></span><a href="#research">Research</a><a href="#skills">Skills</a><a href="#pubs">Publications</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a><button class="tg" id="tg" role="switch" aria-checked="false" aria-label="Dark mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button></div></nav>
+
+<style>
+header{padding:64px 0 72px}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) clamp(170px,30vw,360px);gap:clamp(20px,4vw,56px);align-items:start}
+header h1{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(42px,5.8vw,60px);line-height:1;color:var(--acc);letter-spacing:0}
+.role{font-size:23px;font-weight:600;margin:14px 0 18px;color:var(--ink)}
+.bio{max-width:68ch;text-align:justify;hyphens:auto;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--acc);color:var(--acc);text-decoration:none;font-weight:600}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.btn:hover{border-color:var(--accd)}.btn.main:hover{background:var(--accd)}
+#photo{margin:0;width:100%;aspect-ratio:4/5;border-radius:18px;border:2px dashed var(--acc);background:var(--soft);display:grid;place-items:center;text-align:center;color:var(--mute);overflow:hidden;position:relative}
+#photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+#photo:has(img){border:0}#photo:has(img) span{display:none}
+#photo small{font-size:13px;opacity:.8}
+@media(max-width:560px){header .wrap{grid-template-columns:minmax(0,1fr) 104px;gap:16px}header .wrap>div{display:contents}header h1{grid-column:1;grid-row:1}#photo{grid-column:2;grid-row:1;height:auto;min-height:0;aspect-ratio:4/5;align-self:start}.role,.bio,.btns{grid-column:1/-1}}
+</style>
+<header><div class="wrap">
+<div>
+<h1>Vardhan Peddamallu</h1>
+<p class="role">Ph.D. Candidate, Chemical Engineering · UC Davis · Expected 2027</p>
+<p class="bio">I integrate computational tools with wet-lab experiments to understand protein dynamics and protein-protein interactions. In the Shah lab, I study ANKLE2, a human protein critical for cell division and neurodevelopment, using affinity purification-based assays and accelerated molecular dynamics simulations. I'm looking for roles at the intersection of computational and experimental protein design.</p>
+<div class="btns">
+<a class="btn main" href="resume.pdf">Download Resume</a>
+<a class="btn" href="mailto:vpeddamallu@ucdavis.edu">Email</a>
+<a class="btn" href="https://scholar.google.com/citations?user=Q_ePHcwAAAAJ&amp;hl=en">Google Scholar</a>
+<a class="btn" href="https://www.linkedin.com/in/vardhan-peddamallu-99268a1b9/">LinkedIn</a>
+</div>
+</div>
+<figure id="photo"><img src="photo.jpg" alt="Portrait of Vardhan Peddamallu" onerror="this.remove()"><span>Photo<br><small>photo.jpg</small></span></figure>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+#research{padding:88px 0 96px}#research h2{font-size:clamp(40px,5.4vw,58px);margin-bottom:36px}
+.flip{perspective:1400px;height:460px;cursor:pointer;border-radius:14px}
+.flip:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.inner{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+.flip:hover .inner,.flip:focus-within .inner,.flip.on .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;overflow:hidden;background:var(--soft);border:1px solid var(--line);display:flex;flex-direction:column}
+.front .img{flex:1;position:relative;background:var(--line);display:grid;place-items:center;color:var(--mute);font-size:14px}
+.front .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px}
+.front .img:has(img) span{display:none}.front .img:has(img){background:var(--soft)}
+.front .cap{padding:20px 26px 24px}.front .cap h3{font-size:clamp(23px,2.2vw,28px);line-height:1.2}
+.back{transform:rotateY(180deg);padding:clamp(26px,3vw,40px);justify-content:center}
+.back ul{margin:12px 0 0;padding-left:20px;color:var(--mute)}
+.back .hook{color:var(--mute);margin:16px 0 26px;font-size:clamp(21px,2vw,24px);line-height:1.45}
+.back .btn{align-self:flex-start;cursor:pointer;background:transparent;font:inherit;font-weight:600}
+#story{width:min(760px,calc(100vw - 32px));max-height:calc(100vh - 48px);padding:0;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink)}
+#story::backdrop{background:rgba(10,11,13,.55)}
+#story .sbody{padding:28px clamp(20px,4vw,40px) 34px;overflow:auto;max-height:calc(100vh - 48px)}
+#story .sclose{position:sticky;float:right;top:14px;margin:14px 14px 0 0;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;z-index:2}
+#story h3{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(28px,4vw,36px);line-height:1.1;margin:18px 0 6px}
+#story h4{font-size:15px;font-weight:700;color:var(--mute);margin:22px 0 4px;letter-spacing:.02em}
+#story p{margin:0}
+#story .sfig{position:relative;aspect-ratio:16/9;border-radius:12px;background:var(--soft);display:grid;place-items:center;color:var(--mute);font-size:15px;overflow:hidden}
+#story .sfig img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+#story .sfig:has(img) span{display:none}
+#story .sfig.vid{background:#fff}#story .sfig video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+:root:not([data-theme=dark]) #story .sfig.vid{background:var(--soft)}:root:not([data-theme=dark]) #story .sfig video{mix-blend-mode:multiply}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #story .sfig.vid{background:#fff}:root:not([data-theme=light]) #story .sfig video{mix-blend-mode:normal}}
+.back li{margin-bottom:6px}
+.tag{display:inline-block;font-size:16px;font-weight:600;color:var(--acc);margin-bottom:6px}
+@media(hover:none){.flip:hover .inner{transform:none}.flip.on .inner{transform:rotateY(180deg)}}
+@media(max-width:560px){.flip{height:440px}.back .hook{font-size:19px;margin:12px 0 20px}}
+</style>
+<section id="research"><div class="wrap">
+<h2>Research</h2>
+<div class="grid" id="projects"></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:18px;font-weight:600}
+</style>
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Computational</h3><div class="chips" id="comp"></div></div>
+<div><h3>Experimental</h3><div class="chips" id="exp"></div></div>
+</div>
+</div></section>
+
+<style>
+.pub{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.pub .yr{font-weight:800;font-size:22px;color:var(--acc)}
+.pub h3{margin-bottom:6px}
+.pub p{margin:0;color:var(--mute)}
+.pub .links a{margin-right:14px;font-weight:600}
+.talks{margin-top:36px}
+.talks li{margin-bottom:8px}
+.plink{font-weight:600;color:var(--acc)}
+</style>
+<dialog id="story" aria-labelledby="stitle"><button class="sclose" aria-label="Close">×</button><div class="sbody"></div></dialog>
+
+<section id="pubs"><div class="wrap">
+<h2>Publications &amp; presentations</h2>
+<div id="publist"></div>
+<div class="talks">
+<h3>Selected talks and posters</h3>
+<ul>
+<li><b>Examining structural consequences of pathogenic ANKLE2 variants using Gaussian accelerated molecular dynamics</b> — AIChE 2026, CHMS Research Symposium 2025 · <a class="plink" href="poster-ankle2.pdf" target="_blank" rel="noopener">Poster</a></li>
+<li><b>Integrating experimentation and computation to dissect a Zika virus-host protein interaction</b> — CZ Biohub 2025, Biophysical Society 2025, DEB Annual Research Symposium 2025, CHMS Research Symposium 2024, Bay Virology Symposium 2024</li>
+<li><b>Image-based profiling of small molecules in an autophagy-dependent manner</b> — CHMS Research Symposium 2023 · <a class="plink" href="poster-autophagy.pdf" target="_blank" rel="noopener">Poster</a></li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.item .when{color:var(--mute);font-size:18px}
+.item p{grid-column:1/-1;margin:4px 0 0;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px}
+.award{font-size:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.award span{color:var(--acc);font-weight:600;margin-right:10px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="teaching"><div class="wrap two">
+<div>
+<h2>Teaching &amp; leadership</h2>
+<div id="roles"></div>
+</div>
+<div>
+<h2>Awards</h2>
+<div class="award"><span>2025</span>Leaders for the Future Fellowship</div>
+<div class="award"><span>2024</span>CHMS Research Symposium Poster Award</div>
+<div class="award"><span>2024</span>E-SEARCH Travel Award</div>
+<h2 style="margin-top:56px">Education</h2>
+<div class="item"><b>Ph.D., Chemical Engineering</b><span class="when">2022-2027</span><p>UC Davis · Designated Emphasis in Biotechnology · GPA 4.0</p></div>
+<div class="item"><b>B.Tech., Chemical Engineering</b><span class="when">2018-2022</span><p>Vellore Institute of Technology, India</p></div>
+</div>
+</div></section>
+
+
+
+<style>
+#contact{background:var(--soft)}
+#contact p{max-width:60ch;color:var(--mute)}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,230px);gap:clamp(28px,5vw,64px);align-items:center}
+.run{margin:0;display:grid;gap:14px}
+.run img{width:100%;aspect-ratio:1195/1367;object-fit:cover;border-radius:16px;display:block}
+.run figcaption{font-style:italic;font-size:inherit;font-weight:400;line-height:1.55;color:var(--mute)}
+@media(min-width:721px){.ct{padding-right:calc(20px + clamp(0px,9vw,120px))}}
+@media(max-width:720px){.ct{grid-template-columns:minmax(0,1fr)}.run{max-width:240px}}
+footer{background:var(--soft);color:var(--mute);font-size:17px;padding:0 0 28px}
+</style>
+<section id="contact"><div class="wrap ct">
+<div>
+<h2>Get in touch</h2>
+<p>I'm open to research internships and industry roles in protein design, computational biophysics and molecular simulations. The best way to reach me is email: <b>vpeddamallu@ucdavis.edu</b></p>
+<div class="btns"><a class="btn main" href="mailto:vpeddamallu@ucdavis.edu">Email me</a><a class="btn" href="resume.pdf">Resume (PDF)</a></div>
+</div>
+<figure class="run"><img src="run.jpg" alt="Vardhan running the Davis Turkey Trot 5K" loading="lazy"><figcaption>When I'm not running simulations, I'm usually out running. Next up: my first marathon, by the end of 2027.</figcaption></figure>
+</div></section>
+<footer><div class="wrap">© 2026 Vardhan Peddamallu · Davis, California</div></footer>
+
+
+<style>
+#mascot{position:absolute;left:0;top:0;width:48px;height:24px;z-index:20;pointer-events:none;transition:transform .55s cubic-bezier(.35,1.25,.5,1);will-change:transform}
+#mascot svg{width:100%;height:100%;overflow:visible;display:block;transform:rotate(-12deg);transform-origin:50% 50%}
+#mascot .o{fill:var(--h1);stroke:var(--h1)}#mascot .i{fill:var(--h2);stroke:var(--h2)}#mascot .e{stroke:var(--h3)}
+#mascot.mv svg{animation:spring .55s ease-in-out}
+@keyframes spring{0%{transform:rotate(-12deg) scaleX(1)}30%{transform:rotate(-12deg) scaleX(.62) scaleY(1.2)}65%{transform:rotate(-12deg) scaleX(1.15) scaleY(.88)}100%{transform:rotate(-12deg) scaleX(1)}}
+</style>
+<div id="mascot" aria-hidden="true"></div>
+<script>
+{
+const projects=[
+{t:"Dissecting a critical Zika virus-host protein interaction",vid:"story-1.mp4",vr:"1260/1008",va:"Molecular dynamics trajectory of the ANKLE2–NS4A complex from 0 to 250 ns",hook:"Zika virus can cause a range of birth defects, the most severe being microcephaly. But how? One clue: the viral protein NS4A binds ANKLE2, a human protein the developing brain depends on. Let’s dissect this interaction at amino acid resolution to understand how it drives disease!",
+q:"Zika virus infection during pregnancy can cause microcephaly, where a baby's brain fails to develop fully. Previous work by Dr. Priya Shah identified that the viral protein NS4A binds ANKLE2, leading to ANKLE2-dependent pathogenesis. To understand, and eventually block, that interaction, we need to know exactly where the two proteins make contact.",
+did:"Both proteins sit in the ER membrane, so I built a membrane system that mimics ER lipid composition, predicted the NS4A-ANKLE2 complex with structure-prediction and docking tools, and ran all-atom molecular dynamics simulations. Contact analysis across the trajectories mapped which residues predominantly stay in contact.",
+found:"The simulations pointed to a previously unrecognized region of NS4A that interacts with ANKLE2. Together with several residues in NS4A’s TM2 and TM3 domains that showed a range of fitness values in deep mutational scanning (DMS), this resulted in candidate mutations to test for their effect on the interaction.",
+next:"I designed and cloned more than 60 targeted point mutants aimed at disrupting this interaction, and I’m currently testing them with affinity purification, combining computational and experimental approaches to pick apart this complex virus-host interaction."},
+{t:"Structural consequences of disease-associated ANKLE2 variants",vid:"story-2.mp4",vr:"1600/480",va:"Side-by-side simulation of wild-type ANKLE2 (Ala109) and the pathogenic Pro109 variant",hook:"Point mutations in ANKLE2 cause primary microcephaly. Interestingly, all known pathogenic mutations lie in, or abolish, ANKLE2’s structured domains. So how do these mutations affect its domain structure and interactions?",
+q:"Inherited mutations in ANKLE2 cause primary microcephaly. Many are single amino-acid changes, so the protein is still made, but something about how it moves or what it binds goes wrong. What, exactly?",
+did:"I used Gaussian accelerated molecular dynamics (GaMD) to sample how human ANKLE2 moves with and without pathogenic point mutations, and wrote a custom MDAnalysis pipeline to quantify structural changes that reproduce across independent simulations. This was paired with proteomics to associate structural changes with interactome changes.",
+found:"The simulations show correlated motion within ANKLE2's structured domains and a kink in its transmembrane helix. We show that select pathogenic variants cause subtle shifts in these dynamics relative to wild type (WT), and together with the proteomics, the work reveals how sensitive the PP2A-ANKLE2 interaction is to these changes.",
+next:"This work is out as a preprint, where I'm co-first author.",link:"https://doi.org/10.64898/2026.09.28.755110"},
+{t:"Orthoflavivirus NS4A oligomerization and membrane curvature",vid:"story-3.mp4",va:"Spinning view of NS4A in a lipid bilayer",hook:"Orthoflavivirus NS4A reorganizes the cell's ER membranes into virus replication factories. How does such a small viral protein induce this membrane curvature, and how does that change when multiple NS4A copies come together?",
+q:"To replicate, orthoflaviviruses such as dengue and Zika reshape the endoplasmic reticulum into replication compartments, small pockets where the viral genome is copied. The viral protein NS4A is thought to help bend the membrane, but how a small protein does that is unclear.",
+did:"I ran GaMD simulations of torsionally modified NS4A embedded in a heterogeneous lipid bilayer to see how it deforms the membrane. Because of computational constraints, we also ran coarse-grained simulations to study NS4A’s behavior in a much larger bilayer, reaching timescales typically not feasible with conventional MD.",
+found:"",
+next:"This project is in progress: I’m currently running buckled-membrane simulations of NS4A to determine its curvature preference. Next, I’ll introduce multiple copies of NS4A and examine how they change or amplify membrane curvature."},
+{t:"Image-based profiling of small molecules",vr:"2000/933",va:"Schematic of autophagic flux: the mKate2-pHluorin-LC3 reporter moves from phagophore to autophagosome to autolysosome, where pHluorin is quenched",hook:"Autophagy is the cell's recycling system. How do you measure what a drug does to it at scale?",
+q:"Autophagy, the cell's recycling system, is linked to cancer, viral infection and neurodegeneration, which makes it a drug target. But comparing how different small molecules change autophagy requires fast, quantitative measurements.",
+did:"I imaged A549 reporter cells expressing a pHluorin-mKate2-LC3 sensor with live-cell fluorescence microscopy, then adapted a Python analysis pipeline that uses Cellpose to count cells automatically and quantify autophagic vesicles in high-resolution images.",
+found:"The pipeline turns large stacks of microscopy images into per-cell autophagy measurements, so modulators can be compared quantitatively in a high-throughput manner.",
+next:""}
+];
+document.getElementById('projects').innerHTML=projects.map((p,i)=>`<div class="flip" tabindex="0" role="button" aria-label="${p.t}: show summary"><div class="inner">
+<div class="face front"><div class="img"><span>Image: project-${i+1}.jpg</span><img src="project-${i+1}.png" alt="" onerror="if(!this.dataset.j){this.dataset.j=1;this.src='project-${i+1}.jpg'}else this.remove()"></div><div class="cap"><h3>${p.t}</h3></div></div>
+<div class="face back"><h3>${p.t}</h3><p class="hook">${p.hook}</p><button class="btn story" data-i="${i}">Read the story</button></div></div></div>`).join('');
+document.querySelectorAll('.flip').forEach(c=>{c.addEventListener('click',e=>{if(e.target.closest('.story'))return;if(matchMedia('(hover:none)').matches)c.classList.toggle('on')});c.addEventListener('keydown',e=>{if(e.target.closest('.story'))return;if(e.key==='Enter'||e.key===' '){e.preventDefault();c.classList.toggle('on')}})});
+const dlg=document.getElementById('story');
+function openStory(i){const p=projects[i];const sec=(h,t)=>t?`<h4>${h}</h4><p>${t}</p>`:'';
+dlg.querySelector('.sbody').innerHTML=`<div class="sfig${p.vid?' vid':''}"${p.vr?` style="aspect-ratio:${p.vr}"`:''}>${p.vid?`<video src="${p.vid}" autoplay muted loop playsinline aria-label="${p.va||''}"></video>`:`<span>Figure: story-${i+1}.jpg</span><img src="story-${i+1}.jpg" alt="${p.va||''}" onerror="this.remove()">`}</div><h3 id="stitle">${p.t}</h3>${sec('The question',p.q)}${sec('What I did',p.did)}${sec('What we found',p.found)}${sec(p.found?'What’s next':'Where it stands',p.next)}${p.link?`<p><a href="${p.link}">Read the preprint</a></p>`:''}`;
+dlg.showModal();dlg.querySelector('.sbody').scrollTop=0;const v=dlg.querySelector('video');if(v&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();v.controls=true}}
+document.addEventListener('click',e=>{const b=e.target.closest('.story');if(b){e.stopPropagation();openStory(+b.dataset.i)}});
+dlg.querySelector('.sclose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('close',()=>{const v=dlg.querySelector('video');if(v)v.pause()});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+const pubs=[
+{y:2026,t:"Integrative proteomic analysis and molecular dynamics simulations of ANKLE2 reveal mechanisms of microcephaly",a:"Fishburn A. T.<sup>†</sup>, <b>Peddamallu V.<sup>†</sup></b>, Lopez N. J., Bilkic I. M., Hixson I. J., Mambou E., Pan H., Bonaventure B., Florio C. J., Skawinski C. L. S., Lopez Ramos M., Bandivadekar P. R., Becker S. S., Gidugu B. L., Fishburn J. L. A., Gudinas A. P., Barlow J. H., Mai D. J., Ahn S.-H., Johnson J. R., Link N. & Shah P. S.",v:"bioRxiv (2026) · <sup>†</sup>equal contribution",u:"https://doi.org/10.64898/2026.09.28.755110"},
+{y:2026,t:"Discriminating betacoronavirus receptor usage across subgenera using protein structure prediction and molecular dynamics",a:"Garimella S. S., Lauro G., <b>Peddamallu V.</b>, Bandivadekar P. R., Thyagatur Kidigannappa A., Faller R., Ahn S.-H. & Shah P. S.",v:"bioRxiv (2026)",u:"https://doi.org/10.64898/2026.09.25.754509"},
+{y:2025,t:"Yellow Fever Virus interactomes reveal common and divergent strategies of replication and evolution for mosquito-borne flaviviruses",a:"Kenaston M. W., Cherkashchenko L.<sup>†</sup>, Skawinski C. L. S.<sup>†</sup>, Fishburn A. T., <b>Peddamallu V.</b>, Florio C. J., Robertson A. E., Bhattacharya T., Young J. M., Malik H. S. & Shah P. S.",v:"bioRxiv (2025) · accepted at Cell · <sup>†</sup>equal contribution",u:"https://doi.org/10.1101/2025.06.14.659623"},
+{y:2024,t:"Let's talk about flux: the rising potential of autophagy rate measurements in disease",a:"Beesabathuni N. S., Kenaston M. W., Gangaraju R., Adia N. A. B., <b>Peddamallu V.</b> & Shah P. S.",v:"Autophagy 20(11), 2574-2580 (2024)",u:"https://pubmed.ncbi.nlm.nih.gov/38984617/"}
+];
+document.getElementById('publist').innerHTML=pubs.map(p=>`<div class="pub"><div class="yr">${p.y}</div><div><h3>${p.t}</h3><p>${p.a}</p><p>${p.v}</p><p class="links"><a href="${p.u}">Paper</a><a href="#">PDF</a></p></div></div>`).join('');
+
+const comp=["GROMACS","AMBER / AmberTools","GaMD","Weighted ensemble","MDAnalysis","Python","MATLAB","Linux / HPC / Slurm","AlphaFold / Multimer","ClusPro","CHARMM-GUI","ChimeraX","PyMOL","VMD","Cellpose","ImageJ","NIS-Elements","SnapGene","Affinity Designer","Git / Jupyter","LaTeX","Benchling"];
+const exp=["Mammalian cell culture","Affinity purification","Live-cell & fluorescence microscopy","Autophagy flux assays","Molecular cloning","PCR","Transfection","Stable cell lines","SDS-PAGE","Western blot","Immunofluorescence","Viability & proliferation assays"];
+const chip=a=>a.map(s=>`<span>${s}</span>`).join('');
+document.getElementById('comp').innerHTML=chip(comp);
+document.getElementById('exp').innerHTML=chip(exp);
+
+const roles=[
+{t:"Research Mentor",w:"2024-present",d:"Trained three undergraduates in experimental and computational methods on publication-oriented projects, through the E-SEARCH program."},
+{t:"Teaching Assistant",w:"2023-present",d:"Everyday Biology (2025, 2026): mentored virus-focused PSA projects and science communication. Chemical Kinetics & Reaction Engineering (2024): exam reviews and office hours for 70+ students. General Chemistry (2023): lab instruction for 30+ students."},
+{t:"Laboratory Safety Manager",w:"2023-present",d:"Run safety training and annual refreshers for the Shah Lab, and maintain its standard operating procedures for chemicals and workflows."}
+];
+document.getElementById('roles').innerHTML=roles.map(r=>`<div class="item"><b>${r.t}</b><span class="when">${r.w}</span><p>${r.d}</p></div>`).join('');
+
+
+/* faint helix ribbons around section headings */
+const PITCH=64,AMP=17,RW=10,SC=30,HXH=2*(AMP+SC+5);
+let hxSeed=0;function band(W){const cy=HXH/2,turns=W/PITCH,N=Math.ceil(turns*48),P=[],seg=[];
+const pt=a=>({x:a/(2*Math.PI)*PITCH,y:cy+AMP*Math.sin(a),z:Math.cos(a),a});
+for(let i=0;i<=N;i++)P.push(pt(i/N*turns*2*Math.PI));
+for(let i=0;i<N;i++){const p=P[i],r=P[i+1];seg.push({z:(p.z+r.z)/2,svg:`<polygon points="${[[p.x-RW/2,p.y],[p.x+RW/2,p.y-RW*.18],[r.x+RW/2,r.y-RW*.18],[r.x-RW/2,r.y]].map(v=>v[0].toFixed(1)+','+v[1].toFixed(1)).join(' ')}" fill="currentColor" stroke="currentColor" stroke-width=".6" stroke-linejoin="round"/>`})}
+const AA=[
+{a:[[1,0]],b:[[0,1]]},
+{a:[[1,0],[1.5,.87]],b:[[0,1],[1,2]]},
+{a:[[1,0],[1.5,-.87],[1.5,.87]],b:[[0,1],[1,2],[1,3]]},
+{a:[[1,0],[1.5,.87],[2.5,.87],[3,1.73],[3,0]],b:[[0,1],[1,2],[2,3],[3,4],[3,5]]},
+{a:[[1,0],[1.5,.87],[2.5,.87],[3,1.73],[4,1.73]],b:[[0,1],[1,2],[2,3],[3,4],[4,5]]},
+{a:[[1.00,0.00],[2.00,0.00],[2.50,0.87],[3.50,0.87],[4.00,0.00],[3.50,-0.87],[2.50,-0.87]],b:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,2]]},
+{a:[[1,0],[1.5,-.87],[1.5,.87]],b:[[0,1],[1,2],[1,3]]},
+{a:[[1,0],[1.5,.87],[2.5,.87],[1,1.73]],b:[[0,1],[1,2],[2,3],[2,4]]},
+{a:[[1.00,0.00],[2.00,0.00],[2.50,0.87],[3.50,0.87],[4.00,0.00],[3.50,-0.87],[2.50,-0.87],[5.00,0.00]],b:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,2],[5,8]]},
+{a:[[1.00,0.00],[2.00,0.00],[2.59,0.81],[3.54,0.50],[3.54,-0.50],[2.59,-0.81],[4.28,-1.17],[4.07,-2.15],[3.12,-2.46],[2.38,-1.79]],b:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,2],[5,7],[7,8],[8,9],[9,10],[10,6]]},
+{a:[[1,0],[1.5,-.87],[1.5,.87],[2.5,.87]],b:[[0,1],[1,2],[1,3],[3,4]]}
+];
+const BL=5;let ri=hxSeed;const POOL=turns<3?[0,1,2,6,7,10,5,3]:AA.map((_,k)=>k);
+const step=100*Math.PI/180;for(let a=step/2;a<turns*2*Math.PI;a+=step){const p=pt(a),d=Math.sin(a)>=0?1:-1,t=AA[POOL[(ri++*7)%POOL.length]];
+const pos=[[p.x,p.y-RW*.09],...t.a.map(([u,v])=>[p.x+v*BL,p.y+d*(RW*.3+u*BL)])];let g='';
+t.b.forEach(([i,j])=>g+=`<line x1="${pos[i][0].toFixed(1)}" y1="${pos[i][1].toFixed(1)}" x2="${pos[j][0].toFixed(1)}" y2="${pos[j][1].toFixed(1)}" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`);
+
+seg.push({z:p.z+.001,svg:g})}
+seg.sort((m,n)=>m.z-n.z);let bk='',fr='';seg.forEach(o=>o.z>0?fr+=o.svg:bk+=o.svg);return{bk,fr}}
+const heads=[...document.querySelectorAll('header h1, section h2')];
+heads.forEach(h=>{h.innerHTML=`<span class="hx">${h.innerHTML}</span>`});
+function drawHx(){document.querySelectorAll('.hx').forEach(sp=>{sp.querySelectorAll('svg').forEach(x=>x.remove());
+const W=sp.offsetWidth,H=HXH;hxSeed=[...document.querySelectorAll('.hx')].indexOf(sp)*3;const{bk,fr}=band(W);
+sp.insertAdjacentHTML('afterbegin',`<svg class="bk" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true">${bk}</svg>`);
+sp.insertAdjacentHTML('beforeend',`<svg class="fr" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true">${fr}</svg>`)})}
+drawHx();addEventListener('resize',()=>{clearTimeout(drawHx.t);drawHx.t=setTimeout(drawHx,150)});document.fonts&&document.fonts.ready.then(drawHx);
+/* light/dark switch */
+const tg=document.getElementById('tg'),root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':mq.matches;
+const sync=()=>tg.setAttribute('aria-checked',isDark());
+const apply=t=>{root.dataset.theme=t;try{localStorage.setItem('vp-theme',t)}catch(e){}sync()};
+tg.addEventListener('click',()=>apply(isDark()?'light':'dark'));
+mq.addEventListener('change',sync);new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['data-theme']});sync();
+/* helix mascot (NewCartoon-style ribbon) */
+const OUT='o',IN='i',END='e';
+function ribbon(ph){const turns=2.5,x0=6,x1=38,A=7,cy=11,w=4.4,N=120,P=[];for(let i=0;i<=N;i++){const t=i/N,a=t*turns*2*Math.PI+ph;P.push({x:x0+(x1-x0)*t,y:cy+A*Math.sin(a),z:Math.cos(a)})}
+const q=[];for(let i=0;i<N;i++){const p=P[i],r=P[i+1];q.push({z:(p.z+r.z)/2,pts:[[p.x-w/2,p.y],[p.x+w/2,p.y-.8],[r.x+w/2,r.y-.8],[r.x-w/2,r.y]]})}
+q.sort((m,n)=>m.z-n.z);let s=`<line x1="1.5" y1="${cy}" x2="${P[0].x}" y2="${P[0].y}" class="e" stroke-width="1.6" stroke-linecap="round"/><line x1="${P[N].x}" y1="${P[N].y}" x2="42.5" y2="${cy}" class="e" stroke-width="1.6" stroke-linecap="round"/>`;
+q.forEach(o=>{const c=o.z>0?OUT:IN;s+=`<polygon points="${o.pts.map(v=>v[0].toFixed(2)+','+v[1].toFixed(2)).join(' ')}" class="${c}" stroke-width=".45" stroke-linejoin="round"/>`});return s}
+const M=document.getElementById('mascot');M.innerHTML='<svg viewBox="0 0 44 22"></svg>';const MS=M.firstChild;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let ph=0,lt=performance.now();function spin(now){ph+=(now-lt)/1000*1.6;lt=now;MS.innerHTML=ribbon(ph);if(!still)requestAnimationFrame(spin)}
+still?MS.innerHTML=ribbon(0):requestAnimationFrame(spin);
+let lastPos='';
+const rect=el=>{const r=el.getBoundingClientRect();return{l:r.left+scrollX,t:r.top+scrollY,w:r.width,h:r.height}};
+function textRect(el){const rg=document.createRange();rg.selectNodeContents(el);const rs=[...rg.getClientRects()],a=rs[0]||el.getBoundingClientRect(),z=rs[rs.length-1]||a;return{l:a.left+scrollX,r:z.right+scrollX,t:z.top+scrollY,h:z.height}}
+function place(x,y){const W=M.offsetWidth,mx=document.documentElement.clientWidth-W-4;x=Math.round(Math.max(4,Math.min(mx,x)));y=Math.round(y);const k=x+','+y;if(k===lastPos)return;
+const moved=lastPos!=='';lastPos=k;M.style.transform=`translate(${x}px,${y}px)`;if(moved&&!still){M.classList.remove('mv');void M.offsetWidth;M.classList.add('mv')}}
+let anchor=document.querySelector('.btn'),stable=anchor;
+function sitOn(el){anchor=el;if(!el.closest('.flip'))stable=el;const r=el.matches('h3')?textRect(el):rect(el);place(r.l-M.offsetWidth*.3,r.t-M.offsetHeight+3)}
+const targets='.btn,.pub .links a,.plink,.skills h3';
+document.addEventListener('pointerover',e=>{if(e.pointerType==='touch')return;let el=e.target.closest(targets);if(!el){const col=e.target.closest('.skills>div');if(col)el=col.querySelector('h3')}if(el&&el!==anchor)sitOn(el)});
+document.addEventListener('focusin',e=>{if(e.target.matches(targets))sitOn(e.target)});
+let raf=0;const req=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{lastPos='';M.style.transition='none';sitOn(anchor);void M.offsetWidth;M.style.transition=''})};
+addEventListener('resize',req);document.fonts&&document.fonts.ready.then(req);req();
+const backHome=f=>{if(anchor&&f.contains(anchor)&&!document.getElementById('story').open)sitOn(stable)};
+document.querySelectorAll('.flip').forEach(f=>{f.addEventListener('pointerleave',()=>backHome(f));f.addEventListener('focusout',e=>{if(!f.contains(e.relatedTarget))backHome(f)})});
+document.getElementById('story').addEventListener('close',()=>document.querySelectorAll('.flip').forEach(f=>{if(!f.matches(':hover'))backHome(f)}));
+
+
+
+}
+</script>
+</body>
+</html>
